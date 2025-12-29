@@ -1,0 +1,11 @@
+{
+  "name": "plant-api",
+  "type": "module",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "env": "^0.0.2",
+    "express": "^4.19.2",
+    "node-fetch": "^3.3.2"
+  }
+}
